@@ -1,0 +1,41 @@
+package com.jtc.practice;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.stream.Collectors;
+
+public class DataPractice {
+
+	public static void main(String[] args) {
+	
+		String name="Akshay";
+		
+		
+		for(int i=0;i<=name.length()-1;i++) {
+			
+			char ch=name.charAt(i);
+			
+			System.out.println(ch);
+			
+		}
+		
+		System.out.println("\n");
+		
+		int Data[]= {1,2,3,4,5};
+		
+		
+	ArrayList<Integer>Res=Arrays.stream(Data)
+			.boxed().collect(Collectors.toCollection(ArrayList::new));
+	
+	
+	int sec=Res.stream().sorted((a,b)->b.compareTo(a)).skip(1).findFirst().get();
+	
+	System.out.println(sec);
+		
+		
+		
+		
+		
+
+	}
+}
