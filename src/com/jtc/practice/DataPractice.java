@@ -50,8 +50,15 @@ public class DataPractice {
 	
 	System.out.println(Arrays.toString(newarr));
 	
-		
-		
+	System.out.println("toUppercase\n");
+	
+	
+	String user="akshay";
+	
+	String res=user.toUpperCase();
+	System.out.println(res);
+	
+	
 		
 		
 		
