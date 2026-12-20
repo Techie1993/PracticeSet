@@ -58,6 +58,26 @@ public class DataPractice {
 	String res=user.toUpperCase();
 	System.out.println(res);
 	
+	System.out.println("Even Numbers\n");
+	
+	int nums[]= {14,17,13,19,21,24};
+	
+	for(int i=0;i<=nums.length-1;i++) {
+		if(nums[i]%2==0) {
+			System.out.println(nums[i]);
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 		
 		
