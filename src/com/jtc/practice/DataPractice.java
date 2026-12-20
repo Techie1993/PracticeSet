@@ -31,6 +31,25 @@ public class DataPractice {
 	int sec=Res.stream().sorted((a,b)->b.compareTo(a)).skip(1).findFirst().get();
 	
 	System.out.println(sec);
+	
+	System.out.println("Removal\n");
+	
+	int Digits[]= {14,15,25,24,23,17};
+	
+	int tar=23;
+	
+	int newarr[]=new int[Digits.length-1];
+	int j=0;
+	
+	for(int i=0;i<=Digits.length-1;i++) {
+		if(Digits[i]!=tar) {
+			newarr[j]=Digits[i];
+			j++;
+		}
+	}
+	
+	System.out.println(Arrays.toString(newarr));
+	
 		
 		
 		
