@@ -68,20 +68,6 @@ public class DataPractice {
 		}
 	}
 	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-		
-		
-		
 
 	}
 }
