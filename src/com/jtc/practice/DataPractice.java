@@ -2,6 +2,7 @@ package com.jtc.practice;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
 import java.util.stream.Collectors;
 
 public class DataPractice {
@@ -68,6 +69,20 @@ public class DataPractice {
 		}
 	}
 	
-
+	
+	System.out.println("Consecutive\n");
+	
+	int digits[]= {1,6,2,4,3,5};
+	
+	ArrayList<Integer>Ress=Arrays.stream(digits).boxed()
+			.collect(Collectors.toCollection(ArrayList::new));
+	
+	
+	List<Integer>result=Ress.stream().sorted((a,b)->a.compareTo(b)).toList();
+	
+	System.out.println(result);
+	
+	
+	
 	}
 }
